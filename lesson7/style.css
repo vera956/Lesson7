@@ -1,0 +1,42 @@
+.parent{
+    height: 1000px;
+    width: 1000px;
+}
+.parent1{
+    padding-top: 300px;
+    padding-left: 200px;
+    background-color: violet;
+}
+.children{
+    width: 400px;
+    height: 400px;
+}
+
+.children1{
+    background-color: brown;
+}
+
+.parent2{
+background-color: black;
+}
+
+.children2{
+position: absolute;
+top:800px;
+left:200px;
+background-color: blue;
+}
+
+.wrapper{
+    position:relative;
+    width: 2000px;
+    height: 2000px;
+    background-color: darkgreen;
+}
+
+.children3{
+    position: absolute;
+    top:1600px;
+    left: 700px;
+    background-color: blue;
+    }
